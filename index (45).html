@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SDL Clan | Recrutamento Staff</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Rajdhani:wght@500;700;900&display=swap');
+
+    :root {
+      --bg-dark: #0a0a0c;
+      --card-bg: #141418;
+      --card-border: #262630;
+      --accent-white: #ffffff;
+      --accent-gray: #8b8b9e;
+      --text-main: #f0f0f5;
+      --text-muted: #717182;
+    }
+
+    body {
+      font-family: 'Rajdhani', sans-serif;
+      background-color: var(--bg-dark);
+      background-image: radial-gradient(#22222d 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: var(--text-main);
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container { width: 100%; max-width: 680px; }
+
+    /* Header e Logo */
+    .brand-header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .logo-img {
+      max-width: 140px;
+      height: auto;
+      border-radius: 50%;
+      border: 3px solid var(--accent-white);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    }
+
+    .clan-title {
+      font-family: 'Permanent Marker', cursive;
+      font-size: 32px;
+      color: var(--accent-white);
+      margin-top: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-shadow: 0 0 10px rgba(255,255,255,0.3);
+    }
+
+    /* Cards */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+      transition: border-color 0.3s ease;
+    }
+
+    .card:hover { border-color: #3b3b4a; }
+
+    .header-card {
+      border-top: 6px solid var(--accent-white);
+    }
+
+    h1 {
+      font-family: 'Permanent Marker', cursive;
+      color: #ffffff;
+      margin: 0 0 10px 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    p.desc {
+      color: var(--accent-gray);
+      line-height: 1.5;
+      font-size: 16px;
+      margin-bottom: 15px;
+      font-weight: 500;
+    }
+
+    .info-badge {
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 4px solid var(--accent-white);
+      padding: 12px;
+      font-size: 14px;
+      color: var(--accent-gray);
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 15px;
+    }
+
+    .required-note {
+      color: #ff4d4d;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* Form Fields */
+    label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text-main);
+      font-size: 17px;
+      letter-spacing: 0.5px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 14px;
+      background: #0d0d10;
+      border: 1px solid #2a2a35;
+      border-radius: 8px;
+      color: var(--text-main);
+      font-family: 'Rajdhani', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      box-sizing: border-box;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    input[type="text"]:focus,
+    input[type="number"]:focus,
+    textarea:focus,
+    select:focus {
+      border-color: var(--accent-white);
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.15);
+    }
+
+    .btn-submit {
+      width: 100%;
+      background-color: var(--accent-white);
+      color: #0a0a0c;
+      border: none;
+      padding: 16px;
+      border-radius: 8px;
+      font-family: 'Permanent Marker', cursive;
+      font-size: 20px;
+      letter-spacing: 2px;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 20px rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-submit:hover {
+      background-color: #e0e0e0;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 25px rgba(255, 255, 255, 0.35);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <div class="brand-header">
+      <img src="Captura de tela 2026-07-24 204904.png" alt="SDL Logo" class="logo-img">
+      <div class="clan-title">SDL CLAN</div>
+    </div>
+
+    <div class="card header-card">
+      <h1>FORMULÁRIO DE STAFF ON! 🎮</h1>
+      <p class="desc">Quer fazer parte da equipe de moderação e ajudar a construir o melhor servidor de Stumble Guys da comunidade? Preencha o formulário abaixo!</p>
+      
+      <div class="info-badge">
+        ⚠️ Responda com sinceridade e detalhes. Suas respostas serão avaliadas pela administração do clã.
+      </div>
+
+      <div class="required-note">* Indica uma pergunta obrigatória</div>
+    </div>
+
+    <form id="formStaff">
+
+      <div class="card">
+        <label for="p1">1. Qual é o seu nome? <span class="required-note">*</span></label>
+        <input type="text" id="p1" required placeholder="Digite seu nome completo ou como gosta de ser chamado">
+      </div>
+
+      <div class="card">
+        <label for="p2">2. Qual é o seu @ do Discord? <span class="required-note">*</span></label>
+        <input type="text" id="p2" required placeholder="Ex: usuario_sdl">
+      </div>
+
+      <div class="card">
+        <label for="p3">3. Qual é a sua idade? <span class="required-note">*</span></label>
+        <input type="number" id="p3" required placeholder="Sua idade">
+      </div>
+
+      <div class="card">
+        <label for="p4">4. Qual é o seu fuso horário / país? <span class="required-note">*</span></label>
+        <input type="text" id="p4" required placeholder="Ex: Horário de Brasília (BRT) / Brasil">
+      </div>
+
+      <div class="card">
+        <label for="p5">5. Há quanto tempo você está na SDL? <span class="required-note">*</span></label>
+        <input type="text" id="p5" required placeholder="Ex: 3 meses, 1 ano...">
+      </div>
+
+      <div class="card">
+        <label for="p6">6. Você já foi Staff em outro servidor? Se sim, qual? <span class="required-note">*</span></label>
+        <textarea id="p6" required placeholder="Conte sua experiência anterior..."></textarea>
+      </div>
+
+      <div class="card">
+        <label for="p7">7. Por que você quer entrar para a Staff da SDL? <span class="required-note">*</span></label>
+        <textarea id="p7" required placeholder="Explique sua motivação..."></textarea>
+      </div>
+
+      <div class="card">
+        <label for="p8">8. O que faz de você um bom Staff? <span class="required-note">*</span></label>
+        <textarea id="p8" required placeholder="Destaque suas qualidades e pontos fortes..."></textarea>
+      </div>
+
+      <div class="card">
+        <label for="p9">9. Como você lidaria com um membro desrespeitando as regras? <span class="required-note">*</span></label>
+        <textarea id="p9" required placeholder="Descreva os passos que você tomaria..."></textarea>
+      </div>
+
+      <div class="card">
+        <label for="p10">10. Quanto tempo por dia você pode dedicar ao servidor? <span class="required-note">*</span></label>
+        <input type="text" id="p10" required placeholder="Ex: 4 a 6 horas por dia">
+      </div>
+
+      <div class="card">
+        <label for="p11">11. Você consegue manter a calma em discussões? <span class="required-note">*</span></label>
+        <select id="p11" required>
+          <option value="">Selecione uma opção...</option>
+          <option value="Sim, perfeitamente">Sim, perfeitamente</option>
+          <option value="Na maioria das vezes">Na maioria das vezes</option>
+          <option value="Às vezes tenho dificuldade">Às vezes tenho dificuldade</option>
+        </select>
+      </div>
+
+      <div class="card">
+        <label for="p12">12. Você sabe trabalhar em equipe? <span class="required-note">*</span></label>
+        <select id="p12" required>
+          <option value="">Selecione uma opção...</option>
+          <option value="Sim, prefiro trabalhar em grupo">Sim, prefiro trabalhar em grupo</option>
+          <option value="Sim, me adapto bem">Sim, me adapto bem</option>
+          <option value="Tenho um pouco de dificuldade">Tenho um pouco de dificuldade</option>
+        </select>
+      </div>
+
+      <div class="card">
+        <label for="p13">13. Qual cargo de Staff você gostaria de ocupar? <span class="required-note">*</span></label>
+        <select id="p13" required>
+          <option value="">Selecione um cargo...</option>
+          <option value="Ajudante / Suporte">Ajudante / Suporte</option>
+          <option value="Moderador de Chat">Moderador de Chat</option>
+          <option value="Organizador de Eventos / Torneios">Organizador de Eventos / Torneios</option>
+          <option value="Divulgador / Mídias">Divulgador / Mídias</option>
+        </select>
+      </div>
+
+      <div class="card">
+        <label for="p14">14. Você conhece bem as regras da SDL? <span class="required-note">*</span></label>
+        <select id="p14" required>
+          <option value="">Selecione...</option>
+          <option value="Sim, conheço todas">Sim, conheço todas</option>
+          <option value="Conheço a maioria">Conheço a maioria</option>
+          <option value="Ainda preciso ler algumas">Ainda preciso ler algumas</option>
+        </select>
+      </div>
+
+      <div class="card">
+        <label for="p15">15. Se um amigo seu quebrar as regras, você aplicaria a punição normalmente? Explique. <span class="required-note">*</span></label>
+        <textarea id="p15" required placeholder="Explique como lidaria com imparcialidade..."></textarea>
+      </div>
+
+      <div class="card">
+        <label for="p16">16. Você aceita seguir as decisões da administração, mesmo quando discordar? <span class="required-note">*</span></label>
+        <select id="p16" required>
+          <option value="">Selecione...</option>
+          <option value="Sim, totalmente">Sim, totalmente</option>
+          <option value="Não">Não</option>
+        </select>
+      </div>
+
+      <div class="card">
+        <label for="p17">17. Tem alguma habilidade que possa ajudar a SDL? <span class="required-note">*</span></label>
+        <textarea id="p17" required placeholder="Ex: Organização de torneios de Stumble Guys, criação de bots, design, edição de vídeos..."></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">ENVIAR FORMULÁRIO</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('formStaff').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const candidatura = {
+        nome: document.getElementById('p1').value,
+        discord: document.getElementById('p2').value,
+        idade: document.getElementById('p3').value,
+        fuso: document.getElementById('p4').value,
+        tempoSdl: document.getElementById('p5').value,
+        expAnterior: document.getElementById('p6').value,
+        motivo: document.getElementById('p7').value,
+        qualidades: document.getElementById('p8').value,
+        lidarRegras: document.getElementById('p9').value,
+        tempoDisponivel: document.getElementById('p10').value,
+        manterCalma: document.getElementById('p11').value,
+        trabalhoEquipe: document.getElementById('p12').value,
+        cargoDesejado: document.getElementById('p13').value,
+        conheceRegras: document.getElementById('p14').value,
+        puniuAmigo: document.getElementById('p15').value,
+        aceitaDecisoes: document.getElementById('p16').value,
+        habilidades: document.getElementById('p17').value,
+        data: new Date().toLocaleDateString('pt-BR') + ' às ' + new Date().toLocaleTimeString('pt-BR', {hour: '2-digit', minute:'2-digit'})
+      };
+
+      const candidaturas = JSON.parse(localStorage.getItem('candidaturasSDL') || '[]');
+      candidaturas.push(candidatura);
+      localStorage.setItem('candidaturasSDL', JSON.stringify(candidaturas));
+
+      alert('Formulário enviado com sucesso para a Administração SDL!');
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
